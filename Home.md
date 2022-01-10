@@ -28,9 +28,10 @@ TODO
 > node 14.17.4
 
 Install dependencies: 
-> npm install -g yarn
-> yarn install
-
+```
+npm install -g yarn
+yarn install
+```
 ### Backend
 
 Install
