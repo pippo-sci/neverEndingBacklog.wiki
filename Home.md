@@ -24,6 +24,14 @@ Install dependencies:
 > npm install -g yarn
 > yarn install
 
+### Backend
+
+Install
+> python 3.7
+
+Install dependencies
+> pip install -R requirements.txt
+
 ## Contributors
 
 - James Rosling
