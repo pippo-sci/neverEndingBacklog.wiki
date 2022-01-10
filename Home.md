@@ -13,7 +13,7 @@ https://www.rosebud.ai/
 
 ## Goal
 
-TODO
+> TODO
 
 ## Architecture
 
@@ -25,7 +25,9 @@ TODO
 
 ### Frontend:
  Install
-> node 14.17.4
+```Shell
+ node 14.17.4
+```
 
 Install dependencies: 
 ```
@@ -35,11 +37,13 @@ yarn install
 ### Backend
 
 Install
-> python 3.8
-
+```
+python 3.8
+```
 Install dependencies
-> pip install -r requirements.txt
-
+```
+pip install -r requirements.txt
+```
 ## Contributors
 
 - James Rosling
