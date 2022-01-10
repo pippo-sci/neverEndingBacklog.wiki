@@ -16,7 +16,14 @@
 
 ## Installation and dependencies
 
-## Contributors
+### Frontend:
+ Install
+> node 14.17.4
+Install dependencies: 
+> npm install -g yarn
+
+>#
+oibutors
 
 - James Rosling
 - Felipe Ramos
