@@ -2,8 +2,8 @@
 
 ## Project options:
 
-- [] Webapp to make ML model (to upscale images) to production service
-- [] Other webapp stuff
+- [ ] Webapp to make ML model (to upscale images) to production service
+- [ ] Other webapp stuff
 
 
 ## Goal
