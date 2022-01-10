@@ -5,8 +5,15 @@
 - [ ] Webapp to make ML model (to upscale images) to production service
 - [ ] Other webapp stuff
 
+## References:
+
+https://www.myheritage.com/deep-nostalgia
+https://www.rosebud.ai/
+
 
 ## Goal
+
+TODO
 
 ## Architecture
 
