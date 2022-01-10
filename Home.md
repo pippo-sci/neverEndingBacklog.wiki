@@ -8,7 +8,10 @@
 ## References:
 
 https://www.myheritage.com/deep-nostalgia
+
 https://www.rosebud.ai/
+
+https://www.domestika.org/en/blog/8416-5-free-apps-for-restoring-and-animating-old-photos
 
 
 ## Goal
