@@ -27,10 +27,10 @@ Install dependencies:
 ### Backend
 
 Install
-> python 3.7
+> python 3.8
 
 Install dependencies
-> pip install -R requirements.txt
+> pip install -r requirements.txt
 
 ## Contributors
 
