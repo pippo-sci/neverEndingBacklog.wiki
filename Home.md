@@ -21,9 +21,9 @@
 > node 14.17.4
 Install dependencies: 
 > npm install -g yarn
+> yarn install
 
->#
-oibutors
+## Contributors
 
 - James Rosling
 - Felipe Ramos
