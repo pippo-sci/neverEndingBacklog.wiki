@@ -5,6 +5,15 @@
 - [ ] Webapp to make ML model (to upscale images) to production service
 - [ ] Other webapp stuff
 
+Ideas from James:
+ - Webapp to make ML model to convert a scanned document into a PDF (same general idea as pictures but using MNIST and other datasets)
+ - messaging app (same idea as mobile project I pitched)
+ - App using maps API and a web scraper to find music events near me
+ - Garbage collection app - tracks garbage trucks in real time on map so you can see if you missed putting out the bins (apparently there 
+   is an API for truck location available)
+
+Current favourite for me is still using ConvNet for image processing (either images to HD or PDF scan)
+
 ## References:
 
 https://www.myheritage.com/deep-nostalgia
