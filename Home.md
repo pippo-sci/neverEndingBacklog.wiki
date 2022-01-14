@@ -1,37 +1,47 @@
 # Welcome to the neverEndingBacklog wiki!
 
-## Project options:
-
-- [ ] Webapp to make ML model (to upscale images) to production service
-- [ ] Other webapp stuff
-
-Ideas from James:
- - Webapp to make ML model to convert a scanned document into a PDF (same general idea as pictures but using MNIST and other datasets)
- - messaging app (same idea as mobile project I pitched)
- - App using maps API and a web scraper to find music events near me
- - Garbage collection app - tracks garbage trucks in real time on map so you can see if you missed putting out the bins (apparently there 
-   is an API for truck location available)
-
-Current favourite for me is still using ConvNet for image processing (either images to HD or PDF scan)
-
-## References:
-
-https://www.myheritage.com/deep-nostalgia
-
-https://www.rosebud.ai/
-
-https://www.domestika.org/en/blog/8416-5-free-apps-for-restoring-and-animating-old-photos
-
 
 ## Goal
 
-> TODO
+> Web-app to help students to check their knowledge by extracting information from slides (in PDF) and turn them in questionaries like Kahoo.
 
 ## Architecture
 
-- React Frontend
+### React Frontend
+- Document Upload
+- Download ouput
+- Loaded Icon
+- Control panel with number of questions, type of questions
+- Question screen
+- Score system
+- refresh button
 
-- Django API backend
+
+### Backend Rest API (Django or FastAPI)
+- receive the document and the arguments
+- Parse the document 
+- Identify parts and put them into dataset
+- Pre-process
+- Apply the library with arguments
+- Output questions as JSON
+- Output PDF doc
+- Docker container 
+
+## User's Stories
+
+| User story                                                               | Area     | Check | 
+| ------------------------------------------------------------------------ | -------- | ----- | 
+| User can upload a PDF file                                               | Frontend | |
+| User can select a number of questions an types (yes/no, Multiple Choice) | Frontend |  |
+| User can answer questions in series                                      | Frontend |  |
+| User can see his score                                                   | Frontend |  |
+| User can download the question as a PDF at the end of the questionary    | Frontend |       |   
+| User Skip a question is not well formulated                              | Frontend |       |    
+| User receive questions from the content of their slides                  | Backend  |       |    
+| User receive questions of the type specified by them                       | Backend  |       |  
+| User's slide document content is extracted to create the questions       |     Backend     |       | 
+
+
 
 ## Installation and dependencies
 
@@ -60,3 +70,23 @@ pip install -r requirements.txt
 
 - James Rosling
 - Felipe Ramos
+
+
+## Project options
+
+Old project Ideas
+ - Webapp to make ML model (to upscale images) to production service
+ - Webapp to make ML model to convert a scanned document into a PDF (same general idea as pictures but using MNIST and other datasets)
+ - messaging app (same idea as mobile project I pitched)
+ - App using maps API and a web scraper to find music events near me
+ - Garbage collection app - tracks garbage trucks in real time on map so you can see if you missed putting out the bins (apparently there 
+   is an API for truck location available)
+
+
+## Brainstorming References:
+
+https://www.myheritage.com/deep-nostalgia
+
+https://www.rosebud.ai/
+
+https://www.domestika.org/en/blog/8416-5-free-apps-for-restoring-and-animating-old-photos
