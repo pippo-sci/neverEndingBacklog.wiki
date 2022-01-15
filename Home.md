@@ -31,15 +31,16 @@
 
 | User story                                                               | Area     | Check | 
 | ------------------------------------------------------------------------ | -------- | ----- | 
-| User can upload a PDF file                                               | Frontend | |
-| User can select a number of questions an types (yes/no, Multiple Choice) | Frontend |  |
-| User can answer questions in series                                      | Frontend |  |
-| User can see his score                                                   | Frontend |  |
+| User can upload a PDF file                                               | Frontend |       |
+| User can select a number of questions an types (yes/no, Multiple Choice) | Frontend |       |
+| User can answer questions in series                                      | Frontend |       |
+| User can see his score                                                   | Frontend |       |
 | User can download the question as a PDF at the end of the questionary    | Frontend |       |   
 | User Skip a question is not well formulated                              | Frontend |       |    
 | User receive questions from the content of their slides                  | Backend  |       |    
-| User receive questions of the type specified by them                       | Backend  |       |  
-| User's slide document content is extracted to create the questions       |     Backend     |       | 
+| User receive questions of the type specified by them                     | Backend  |       |  
+| User's slide document content is extracted to create the questions       | Backend  |       | 
+| User receive a PDF file with all questions an answers                    | Backend  |       |
 
 
 
