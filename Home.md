@@ -81,6 +81,18 @@ To test Backend, type in Backend folder:
 pytest
 ```
 
+## Deployment
+
+### Frontend:
+
+- Heroku, Netlify or Github
+
+### Backend:
+
+- Heroku
+- Docker
+- Nginx
+
 ## Contributors
 
 - James Rosling
