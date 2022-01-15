@@ -67,6 +67,20 @@ Install dependencies
 ```
 pip install -r requirements.txt
 ```
+## Testing
+
+To test Frontend, type in Fronml folder:
+
+```shell
+npm test
+```
+
+To test Backend, type in Backend folder:
+
+```
+pytest
+```
+
 ## Contributors
 
 - James Rosling
