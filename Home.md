@@ -3,7 +3,7 @@
 
 ## Goal
 
-> Web-app to help students to check their knowledge by extracting information from slides (in PDF) and turn them in questionaries like Kahoo.
+> Web-app to help students to check their knowledge by extracting information from slides (in PDF) and turn them in questionaries like Kahoot.
 
 ## Architecture
 
